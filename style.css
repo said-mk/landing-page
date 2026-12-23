@@ -84,3 +84,23 @@ button{
     width: 150px;
     margin: 0;
 }
+.quote-section{
+    background-color:#dddddd;
+    font: size 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.quote{
+    margin: 0;
+    
+}
+.quoter{
+    margin:0;
+    margin-left: auto;
+    font-weight: 900;
+}
