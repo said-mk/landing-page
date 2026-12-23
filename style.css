@@ -2,10 +2,14 @@ body{
     display: flex;
     flex-direction: column;
     font-family:Roboto, Arial, Georgia, 'Times New Roman';
+    margin:0;
+    padding:0;
 }
 .header{
     display: flex;
     background-color: #1F2937;
+    justify-content: space-between;
+    padding-top: 8px
 
 }
 .logo{
@@ -14,8 +18,14 @@ body{
 }
 a{
     text-decoration: none;
+    color: #F9FAF8;
+    
 }
 ul{
     padding-left: 0;
     list-style-type:none;
+    display: flex;
+    gap:8px;
+    margin: 0;
+
 }
