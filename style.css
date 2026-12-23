@@ -29,3 +29,34 @@ ul{
     margin: 0;
 
 }
+.hero-head{
+    display: flex;
+    justify-content: space-between;
+    background-color: #1F2937;
+    align-items: center;
+
+}
+.hero-head-text{
+   font-size: 48px;
+   color: #F9FAF8;
+   font-weight: 900;
+   margin:0;
+}
+.hero-text{
+    font-size:18px;
+    color:#E5E7EB;
+    margin:0;
+}
+button{
+    background-color: #3882F6;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color:#E5E7EB;
+    font-size: 18px;
+    font-weight: 900;
+}
+.hero-right img{
+    width: 300px;
+    height: 300px;
+    
+}
