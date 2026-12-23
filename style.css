@@ -5,6 +5,13 @@ body{
     margin:0;
     padding:0;
 }
+img{
+    margin: 0;
+    padding:0;
+    width: 150px;
+    height: 225px;
+
+}
 .header{
     display: flex;
     background-color: #1F2937;
@@ -59,4 +66,21 @@ button{
     width: 300px;
     height: 300px;
     
+}
+.info-section{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.info-img{
+    display: flex;
+    gap:16px;
+    width: 100%;
+    justify-content: center;
+}
+
+.pimg{
+    width: 150px;
+    margin: 0;
 }
